@@ -3,7 +3,7 @@
     "outDir": "./dist/",
     "jsx": "react",
     "module": "commonjs",
-    "target": "es5",
+    "target": "es2017",
     "ignoreDeprecations": "6.0",
     "lib": ["es2017", "dom"],
     "sourceMap": true,
